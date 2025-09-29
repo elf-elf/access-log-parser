@@ -2,8 +2,25 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.print("Введите текст и нажмите <Enter>: ");
-        String text = new Scanner(System.in).nextLine();
-        System.out.println("Длина текста: " + text.length());
+        System.out.print("Введите первое число: ");
+        int firstNumber = new Scanner(System.in).nextInt();
+
+        System.out.print("Введите второе число: ");
+        int secondNumber = new Scanner(System.in).nextInt();
+
+        int sum = firstNumber + secondNumber;
+        int difference = firstNumber - secondNumber;
+        int product = firstNumber * secondNumber;
+
+        System.out.println("Сумма: " + sum);
+        System.out.println("Разность: " + difference);
+        System.out.println("Произведение: " + product);
+
+        if (secondNumber == 0) {
+            System.out.println("Частное: деление на ноль!");
+        } else {
+            double quotient = firstNumber / (double) secondNumber;
+            System.out.println("Частное: " + quotient);
+        }
     }
 }
